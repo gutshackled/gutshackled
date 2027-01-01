@@ -3,7 +3,7 @@
 </div>
 
 ![mudclub](https://files.catbox.moe/vvj2wg.png)
-![ThrillBilly](https://files.catbox.moe/87vc8b.png)
+[![ThrillBilly](https://files.catbox.moe/87vc8b.png)](https://open.spotify.com/playlist/3GYHOpxgX27vXlkYNhXexQ?si=MJ9VV287Q5G1mF0XDJQvmQ&utm_source=copy-link&pi=fOu-X1vhTKGPK&sci=spotify%3Acard-config%3A6bHt9GziMMWekpdpR0d7Gi&nd=1&dlsi=83983a31b28b4c3f)
 
 
 
