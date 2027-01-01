@@ -4,7 +4,7 @@
 
 <img width="1640" height="325" alt="1000017093" src="https://github.com/user-attachments/assets/73af4a62-c471-4e6e-a796-6444dccb723c" />
 
-<img width="2880" height="1800" alt="1000017103" src="https://github.com/user-attachments/assets/7877bf7f-6b1b-47a6-858b-c1cfe4ca41f8" />
+![THRILLBILLY](https://files.catbox.moe/87vc8b.png)
 
 
 
